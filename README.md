@@ -3,7 +3,7 @@
 Landing page didática com vídeo (Canva), formulário (Google Forms), PDF e LGPD.
 
 ## Link público do projeto
-https://seu-usuario.github.io/projeto-mobilidade/
+https://migueloctaviomo7-netizen.github.io/adw06/
 
 ## Estrutura
 - index.html
